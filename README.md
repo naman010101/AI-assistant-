@@ -149,6 +149,10 @@ venv\Scripts\python -m pip install winrt-runtime winrt-Windows.Media.Ocr winrt-W
 - [x] Android companion app
 - [x] Reminders and daily brief
 
+## License
+
+Hybrid AI is licensed under the [MIT License](LICENSE).
+
 ## For AI agents
 
 Start with [`agent/README.md`](agent/README.md): plan with checkboxes, file map, decisions, runbook and session log.
